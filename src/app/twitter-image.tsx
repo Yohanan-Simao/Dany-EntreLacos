@@ -18,7 +18,7 @@ export default function TwitterImage() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          backgroundColor: "#9c5d48",
+          backgroundColor: "#c9866f",
           fontFamily: "Georgia, 'Times New Roman', serif",
           padding: "80px",
           position: "relative",

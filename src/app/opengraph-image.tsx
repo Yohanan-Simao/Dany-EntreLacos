@@ -53,7 +53,7 @@ export default function OpengraphImage() {
           style={{
             fontSize: 76,
             fontWeight: 600,
-            color: "#9c5d48",
+            color: "#c9866f",
             textAlign: "center",
             marginBottom: 24,
           }}

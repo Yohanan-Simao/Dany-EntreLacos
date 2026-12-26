@@ -37,7 +37,7 @@ Live source of truth: `src/app/globals.css` (`@theme inline` block).
 |------|-----|--------------|
 | Primary | `#C9866F` | `--color-primary` |
 | Primary Light | `#DCA593` | `--color-primary-light` |
-| Primary Dark | `#9C5D48` | `--color-primary-dark` |
+| Primary Dark | `#C9866F` | `--color-primary-dark` |
 | Primary Deep | `#8C523F` | `--color-primary-deep` |
 | Accent | `#E8D5C4` | `--color-accent` |
 | Accent Light | `#F5F0EA` | `--color-accent-light` |
@@ -88,7 +88,7 @@ Live source of truth: `src/app/globals.css` (`@theme inline` block).
 ```css
 /* Primary Button */
 .btn-primary {
-  background: var(--color-primary-dark);  /* #9C5D48 */
+  background: var(--color-primary-dark);  /* #C9866F */
   color: white;
   border-radius: 9999px;
   padding: 14px 32px;
