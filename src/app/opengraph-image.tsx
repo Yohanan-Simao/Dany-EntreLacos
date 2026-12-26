@@ -44,7 +44,7 @@ export default function OpengraphImage() {
             width: 500,
             height: 500,
             borderRadius: "50%",
-            backgroundColor: "#c48880",
+            backgroundColor: "#c9866f",
             opacity: 0.18,
             display: "flex",
           }}
@@ -53,7 +53,7 @@ export default function OpengraphImage() {
           style={{
             fontSize: 76,
             fontWeight: 600,
-            color: "#985b58",
+            color: "#9c5d48",
             textAlign: "center",
             marginBottom: 24,
           }}

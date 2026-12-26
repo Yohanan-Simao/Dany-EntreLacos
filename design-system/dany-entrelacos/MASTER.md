@@ -35,10 +35,10 @@ Live source of truth: `src/app/globals.css` (`@theme inline` block).
 
 | Role | Hex | CSS Variable |
 |------|-----|--------------|
-| Primary | `#C48880` | `--color-primary` |
-| Primary Light | `#D9A8A2` | `--color-primary-light` |
-| Primary Dark | `#985B58` | `--color-primary-dark` |
-| Primary Deep | `#83524D` | `--color-primary-deep` |
+| Primary | `#C9866F` | `--color-primary` |
+| Primary Light | `#DCA593` | `--color-primary-light` |
+| Primary Dark | `#9C5D48` | `--color-primary-dark` |
+| Primary Deep | `#8C523F` | `--color-primary-deep` |
 | Accent | `#E8D5C4` | `--color-accent` |
 | Accent Light | `#F5F0EA` | `--color-accent-light` |
 | Background | `#FAF7F2` | `--color-background` |
@@ -88,7 +88,7 @@ Live source of truth: `src/app/globals.css` (`@theme inline` block).
 ```css
 /* Primary Button */
 .btn-primary {
-  background: var(--color-primary-dark);  /* #985B58 */
+  background: var(--color-primary-dark);  /* #9C5D48 */
   color: white;
   border-radius: 9999px;
   padding: 14px 32px;
